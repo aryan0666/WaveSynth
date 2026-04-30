@@ -4,7 +4,7 @@ An interactive synthesizer built in Godot 4 for the Creative Coding module at TU
 
 ## Demo Video
 
-https://www.youtube.com/watch?v=07hEstlcAss
+[![WaveSynth Demo](https://img.youtube.com/vi/07hEstlcAss/0.jpg)](https://www.youtube.com/watch?v=07hEstlcAss)
 
 ## What is it?
 
