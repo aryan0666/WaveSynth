@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://bwavesynth01"]
+
+[ext_resource type="Script" uid="uid://cn7l3ek5xwy8r" path="res://Main.gd" id="1_main01"]
+
+[sub_resource type="AudioStreamGenerator" id="AudioStreamGenerator_01"]
+buffer_length = 0.1
+
+[node name="Main" type="Node2D" unique_id=72325209]
+script = ExtResource("1_main01")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=775392061]
+stream = SubResource("AudioStreamGenerator_01")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=434302668]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.06, 0.06, 0.14, 1)
+
+[node name="Title" type="Label" parent="." unique_id=766986700]
+offset_left = 326.0
+offset_top = 30.0
+offset_right = 826.0
+offset_bottom = 90.0
+theme_override_font_sizes/font_size = 48
+text = "〜 WAVE SYNTH 〜"
+
+[node name="WaveLabel" type="Label" parent="." unique_id=1315388445]
+offset_left = 200.0
+offset_top = 130.0
+offset_right = 600.0
+offset_bottom = 160.0
+theme_override_font_sizes/font_size = 18
+text = "Wave Type:"
+
+[node name="WavePicker" type="OptionButton" parent="." unique_id=41756873]
+offset_left = 200.0
+offset_top = 160.0
+offset_right = 520.0
+offset_bottom = 205.0
+theme_override_font_sizes/font_size = 18
+
+[node name="FreqLabel" type="Label" parent="." unique_id=1235262639]
+offset_left = 200.0
+offset_top = 240.0
+offset_right = 800.0
+offset_bottom = 272.0
+theme_override_font_sizes/font_size = 18
+text = "Frequency: 440 Hz"
+
+[node name="FreqSlider" type="HSlider" parent="." unique_id=1093609815]
+offset_left = 200.0
+offset_top = 278.0
+offset_right = 950.0
+offset_bottom = 312.0
+min_value = 80.0
+max_value = 1200.0
+value = 440.0
+
+[node name="VolLabel" type="Label" parent="." unique_id=1938666657]
+offset_left = 200.0
+offset_top = 340.0
+offset_right = 800.0
+offset_bottom = 372.0
+theme_override_font_sizes/font_size = 18
+text = "Volume: 0.50"
+
+[node name="VolSlider" type="HSlider" parent="." unique_id=1675191479]
+offset_left = 200.0
+offset_top = 378.0
+offset_right = 950.0
+offset_bottom = 412.0
+max_value = 1.0
+step = 0.01
+value = 0.5
+
+[node name="DetuneLabel" type="Label" parent="." unique_id=1025596376]
+offset_left = 200.0
+offset_top = 440.0
+offset_right = 800.0
+offset_bottom = 472.0
+theme_override_font_sizes/font_size = 18
+text = "Detune: 0.0 cents"
+
+[node name="DetuneSlider" type="HSlider" parent="." unique_id=1719804003]
+offset_left = 200.0
+offset_top = 478.0
+offset_right = 950.0
+offset_bottom = 512.0
+min_value = -100.0
+step = 0.5
+
+[node name="PlayButton" type="Button" parent="." unique_id=966122239]
+offset_left = 451.0
+offset_top = 560.0
+offset_right = 701.0
+offset_bottom = 620.0
+theme_override_font_sizes/font_size = 26
+text = "▶  PLAY"
+
+[node name="VisualizerRect" type="ColorRect" parent="." unique_id=2099084878]
+offset_left = 100.0
+offset_top = 100.0
+offset_right = 1052.0
+offset_bottom = 120.0
+color = Color(0.12, 0.12, 0.25, 1)
